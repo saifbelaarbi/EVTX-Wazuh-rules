@@ -14816,5 +14816,1338 @@
       101165
     ],
     "last_processed": "2026-06-10T23:00:37.028730+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/evtx_samples/EVTX-ATTACK-SAMPLES/AutomatedTestingTools/Malware/rundll32_cmd_schtask.evtx": {
+    "rules_generated": [
+      104898
+    ],
+    "last_processed": "2026-12-20T04:04:40.778728+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/evtx_samples/EVTX-ATTACK-SAMPLES/AutomatedTestingTools/PanacheSysmon_vs_AtomicRedTeam01.evtx": {
+    "rules_generated": [
+      108795,
+      108796
+    ],
+    "last_processed": "2026-12-20T04:04:40.778737+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/evtx_samples/EVTX-ATTACK-SAMPLES/Credential Access/CA_sysmon_hashdump_cmd_meterpreter.evtx": {
+    "rules_generated": [
+      108801
+    ],
+    "last_processed": "2026-12-20T04:04:40.778740+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/evtx_samples/EVTX-ATTACK-SAMPLES/Credential Access/ppl_bypass_ppldump_knowdll_hijack_sysmon_security.evtx": {
+    "rules_generated": [
+      108803,
+      108804,
+      108805
+    ],
+    "last_processed": "2026-12-20T04:04:40.778747+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/evtx_samples/EVTX-ATTACK-SAMPLES/Credential Access/sysmon_3_10_Invoke-Mimikatz_hosted_Github.evtx": {
+    "rules_generated": [
+      108810
+    ],
+    "last_processed": "2026-12-20T04:04:40.778754+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/evtx_samples/EVTX-ATTACK-SAMPLES/Privilege Escalation/sysmon_privesc_from_admin_to_system_handle_inheritance.evtx": {
+    "rules_generated": [
+      108811
+    ],
+    "last_processed": "2026-12-20T04:04:40.778758+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/evtx_samples/EVTX-to-MITRE-Attack/TA0002-Execution/T1569.002-Service execution/ID7000,7009,7045-Payload deployed via service - Tchopper.evtx": {
+    "rules_generated": [
+      104943,
+      104944,
+      105085,
+      105086,
+      105197,
+      105198,
+      105263,
+      105264,
+      105355,
+      105356,
+      105357,
+      105358
+    ],
+    "last_processed": "2026-12-20T04:04:40.778781+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/application/mssqlserver/win_mssql_add_sysadmin_account.yml": {
+    "rules_generated": [
+      105418
+    ],
+    "last_processed": "2026-12-20T04:04:43.012005+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/appxdeployment_server/win_appxdeployment_server_appx_downloaded_from_file_sharing_domains.yml": {
+    "rules_generated": [
+      101200
+    ],
+    "last_processed": "2026-12-20T04:04:43.012010+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/appxdeployment_server/win_appxdeployment_server_appx_package_in_staging_directory.yml": {
+    "rules_generated": [
+      101202
+    ],
+    "last_processed": "2026-12-20T04:04:43.012014+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/bits_client/win_bits_client_new_transfer_via_file_sharing_domains.yml": {
+    "rules_generated": [
+      105421
+    ],
+    "last_processed": "2026-12-20T04:04:43.012017+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/lsa_server/win_lsa_server_normal_user_admin.yml": {
+    "rules_generated": [
+      108823
+    ],
+    "last_processed": "2026-12-20T04:04:43.012021+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_ad_replication_machine_account.yml": {
+    "rules_generated": [
+      108825
+    ],
+    "last_processed": "2026-12-20T04:04:43.012024+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_ad_replication_non_machine_account.yml": {
+    "rules_generated": [
+      108826
+    ],
+    "last_processed": "2026-12-20T04:04:43.012027+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_default_domain_gpo_modification.yml": {
+    "rules_generated": [
+      107403
+    ],
+    "last_processed": "2026-12-20T04:04:43.012033+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_disable_event_auditing_critical.yml": {
+    "rules_generated": [
+      101223,
+      101224
+    ],
+    "last_processed": "2026-12-20T04:04:43.012040+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_explicit_credential_local_logon.yml": {
+    "rules_generated": [
+      107404
+    ],
+    "last_processed": "2026-12-20T04:04:43.012043+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_hktl_defendnot_default_scheduled_task_activity.yml": {
+    "rules_generated": [
+      101225
+    ],
+    "last_processed": "2026-12-20T04:04:43.012047+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_invoke_obfuscation_clip_services_security.yml": {
+    "rules_generated": [
+      101227
+    ],
+    "last_processed": "2026-12-20T04:04:43.012050+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_invoke_obfuscation_via_compress_services_security.yml": {
+    "rules_generated": [
+      101230
+    ],
+    "last_processed": "2026-12-20T04:04:43.012054+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_invoke_obfuscation_via_stdin_services_security.yml": {
+    "rules_generated": [
+      101232
+    ],
+    "last_processed": "2026-12-20T04:04:43.012056+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_invoke_obfuscation_via_use_clip_services_security.yml": {
+    "rules_generated": [
+      101233
+    ],
+    "last_processed": "2026-12-20T04:04:43.012059+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_invoke_obfuscation_via_var_services_security.yml": {
+    "rules_generated": [
+      101236
+    ],
+    "last_processed": "2026-12-20T04:04:43.012062+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_lsass_access_non_system_account.yml": {
+    "rules_generated": [
+      108831
+    ],
+    "last_processed": "2026-12-20T04:04:43.012065+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_susp_lsass_dump_generic.yml": {
+    "rules_generated": [
+      108842
+    ],
+    "last_processed": "2026-12-20T04:04:43.012068+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/security/win_security_sysmon_channel_reference_deletion.yml": {
+    "rules_generated": [
+      105447,
+      105448
+    ],
+    "last_processed": "2026-12-20T04:04:43.012073+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/smbclient/security/win_smbclient_security_susp_failed_guest_logon.yml": {
+    "rules_generated": [
+      108848
+    ],
+    "last_processed": "2026-12-20T04:04:43.012076+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/system/microsoft_windows_distributed_com/win_system_lpe_indicators_tabtip.yml": {
+    "rules_generated": [
+      113556
+    ],
+    "last_processed": "2026-12-20T04:04:43.012079+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/system/service_control_manager/win_system_hack_smbexec.yml": {
+    "rules_generated": [
+      112609
+    ],
+    "last_processed": "2026-12-20T04:04:43.012082+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/system/service_control_manager/win_system_invoke_obfuscation_clip_services.yml": {
+    "rules_generated": [
+      101256
+    ],
+    "last_processed": "2026-12-20T04:04:43.012085+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/system/service_control_manager/win_system_invoke_obfuscation_via_compress_services.yml": {
+    "rules_generated": [
+      101259
+    ],
+    "last_processed": "2026-12-20T04:04:43.012087+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/system/service_control_manager/win_system_invoke_obfuscation_via_use_clip_services.yml": {
+    "rules_generated": [
+      101262
+    ],
+    "last_processed": "2026-12-20T04:04:43.012090+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/system/service_control_manager/win_system_invoke_obfuscation_via_var_services.yml": {
+    "rules_generated": [
+      101265
+    ],
+    "last_processed": "2026-12-20T04:04:43.012093+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/builtin/wmi/win_wmi_activity_nteventlogfile_cleareventlog.yml": {
+    "rules_generated": [
+      101287
+    ],
+    "last_processed": "2026-12-20T04:04:43.012096+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/create_remote_thread/create_remote_thread_win_hktl_cactustorch.yml": {
+    "rules_generated": [
+      107427
+    ],
+    "last_processed": "2026-12-20T04:04:43.012099+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/create_remote_thread/create_remote_thread_win_susp_password_dumper_lsass.yml": {
+    "rules_generated": [
+      108856
+    ],
+    "last_processed": "2026-12-20T04:04:43.012102+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/create_stream_hash/create_stream_hash_creation_internet_file.yml": {
+    "rules_generated": [
+      101291
+    ],
+    "last_processed": "2026-12-20T04:04:43.012105+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/create_stream_hash/create_stream_hash_file_sharing_domains_download_susp_extension.yml": {
+    "rules_generated": [
+      101292
+    ],
+    "last_processed": "2026-12-20T04:04:43.012108+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/create_stream_hash/create_stream_hash_file_sharing_domains_download_unusual_extension.yml": {
+    "rules_generated": [
+      101293
+    ],
+    "last_processed": "2026-12-20T04:04:43.012111+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/dns_query/dns_query_win_wildcard_dns_service.yml": {
+    "rules_generated": [
+      110222
+    ],
+    "last_processed": "2026-12-20T04:04:43.012113+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_delete/file_delete_win_delete_exchange_powershell_logs.yml": {
+    "rules_generated": [
+      101300
+    ],
+    "last_processed": "2026-12-20T04:04:43.012116+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_event/file_event_win_powershell_drop_binary_or_script.yml": {
+    "rules_generated": [
+      105540
+    ],
+    "last_processed": "2026-12-20T04:04:43.012120+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_event/file_event_win_ripzip_attack.yml": {
+    "rules_generated": [
+      107441
+    ],
+    "last_processed": "2026-12-20T04:04:43.012123+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_event/file_event_win_susp_legitimate_app_dropping_exe.yml": {
+    "rules_generated": [
+      101350
+    ],
+    "last_processed": "2026-12-20T04:04:43.012125+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_event/file_event_win_susp_legitimate_app_dropping_script.yml": {
+    "rules_generated": [
+      101351
+    ],
+    "last_processed": "2026-12-20T04:04:43.012128+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_event/file_event_win_susp_registry_hive_file_creation.yml": {
+    "rules_generated": [
+      107445
+    ],
+    "last_processed": "2026-12-20T04:04:43.012131+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_event/file_event_win_susp_right_to_left_override_extension_spoofing.yml": {
+    "rules_generated": [
+      101355
+    ],
+    "last_processed": "2026-12-20T04:04:43.012134+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/file/file_event/file_event_win_wsl_binary_modification.yml": {
+    "rules_generated": [
+      101364
+    ],
+    "last_processed": "2026-12-20T04:04:43.012137+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/image_load/image_load_office_taskschd_dll_load.yml": {
+    "rules_generated": [
+      105553
+    ],
+    "last_processed": "2026-12-20T04:04:43.012140+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/image_load/image_load_side_load_from_non_system_location.yml": {
+    "rules_generated": [
+      105567,
+      105568
+    ],
+    "last_processed": "2026-12-20T04:04:43.012145+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/image_load/image_load_side_load_rjvplatform_non_default_location.yml": {
+    "rules_generated": [
+      105582
+    ],
+    "last_processed": "2026-12-20T04:04:43.012148+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/image_load/image_load_susp_offreg_dll_load.yml": {
+    "rules_generated": [
+      105597
+    ],
+    "last_processed": "2026-12-20T04:04:43.012151+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/image_load/image_load_wsman_provider_image_load.yml": {
+    "rules_generated": [
+      101389
+    ],
+    "last_processed": "2026-12-20T04:04:43.012153+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/network_connection/net_connection_win_domain_crypto_mining_pools.yml": {
+    "rules_generated": [
+      114056
+    ],
+    "last_processed": "2026-12-20T04:04:43.012156+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/network_connection/net_connection_win_domain_dead_drop_resolvers.yml": {
+    "rules_generated": [
+      110243
+    ],
+    "last_processed": "2026-12-20T04:04:43.012159+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/network_connection/net_connection_win_susp_file_sharing_domains_susp_folders.yml": {
+    "rules_generated": [
+      110254
+    ],
+    "last_processed": "2026-12-20T04:04:43.012162+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_classic/posh_pc_abuse_nslookup_with_dns_records.yml": {
+    "rules_generated": [
+      101407
+    ],
+    "last_processed": "2026-12-20T04:04:43.012165+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_classic/posh_pc_remotefxvgpudisablement_abuse.yml": {
+    "rules_generated": [
+      101410
+    ],
+    "last_processed": "2026-12-20T04:04:43.012167+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_module/posh_pm_hktl_evil_winrm_execution.yml": {
+    "rules_generated": [
+      112618
+    ],
+    "last_processed": "2026-12-20T04:04:43.012170+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_module/posh_pm_invoke_obfuscation_via_compress.yml": {
+    "rules_generated": [
+      101419
+    ],
+    "last_processed": "2026-12-20T04:04:43.012173+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_module/posh_pm_remotefxvgpudisablement_abuse.yml": {
+    "rules_generated": [
+      101425
+    ],
+    "last_processed": "2026-12-20T04:04:43.012176+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_module/posh_pm_susp_invocation_specific.yml": {
+    "rules_generated": [
+      101428
+    ],
+    "last_processed": "2026-12-20T04:04:43.012179+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_adsi_create_user.yml": {
+    "rules_generated": [
+      105603
+    ],
+    "last_processed": "2026-12-20T04:04:43.012182+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_amsi_bypass_pattern_nov22.yml": {
+    "rules_generated": [
+      101437
+    ],
+    "last_processed": "2026-12-20T04:04:43.012185+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_amsi_null_bits_bypass.yml": {
+    "rules_generated": [
+      101438
+    ],
+    "last_processed": "2026-12-20T04:04:43.012188+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_apt_silence_eda.yml": {
+    "rules_generated": [
+      101439
+    ],
+    "last_processed": "2026-12-20T04:04:43.012191+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_cmdlet_invocation_via_exported_commands_array_index.yml": {
+    "rules_generated": [
+      101443
+    ],
+    "last_processed": "2026-12-20T04:04:43.012194+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_computer_discovery_get_adcomputer.yml": {
+    "rules_generated": [
+      111162
+    ],
+    "last_processed": "2026-12-20T04:04:43.012197+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_dotnet_assembly_from_file.yml": {
+    "rules_generated": [
+      101447
+    ],
+    "last_processed": "2026-12-20T04:04:43.012200+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_dump_password_windows_credential_manager.yml": {
+    "rules_generated": [
+      108901
+    ],
+    "last_processed": "2026-12-20T04:04:43.012203+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_etw_trace_evasion.yml": {
+    "rules_generated": [
+      101451,
+      101452,
+      101453
+    ],
+    "last_processed": "2026-12-20T04:04:43.012209+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_hktl_defendnot_installation.yml": {
+    "rules_generated": [
+      101455,
+      101456
+    ],
+    "last_processed": "2026-12-20T04:04:43.012214+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_invoke_obfuscation_via_compress.yml": {
+    "rules_generated": [
+      101458
+    ],
+    "last_processed": "2026-12-20T04:04:43.012216+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_remotefxvgpudisablement_abuse.yml": {
+    "rules_generated": [
+      101471
+    ],
+    "last_processed": "2026-12-20T04:04:43.012219+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_request_kerberos_ticket.yml": {
+    "rules_generated": [
+      108915
+    ],
+    "last_processed": "2026-12-20T04:04:43.012222+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_resolve_list_of_ip_from_file.yml": {
+    "rules_generated": [
+      114554
+    ],
+    "last_processed": "2026-12-20T04:04:43.012225+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_susp_invocation_specific.yml": {
+    "rules_generated": [
+      101487
+    ],
+    "last_processed": "2026-12-20T04:04:43.012227+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_susp_keylogger_activity.yml": {
+    "rules_generated": [
+      113566
+    ],
+    "last_processed": "2026-12-20T04:04:43.012230+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_susp_keywords.yml": {
+    "rules_generated": [
+      101494
+    ],
+    "last_processed": "2026-12-20T04:04:43.012233+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_susp_proxy_scripts.yml": {
+    "rules_generated": [
+      110263
+    ],
+    "last_processed": "2026-12-20T04:04:43.012236+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_susp_start_process.yml": {
+    "rules_generated": [
+      101496
+    ],
+    "last_processed": "2026-12-20T04:04:43.012238+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_timestomp.yml": {
+    "rules_generated": [
+      101503
+    ],
+    "last_processed": "2026-12-20T04:04:43.012241+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_user_discovery_get_aduser.yml": {
+    "rules_generated": [
+      111170
+    ],
+    "last_processed": "2026-12-20T04:04:43.012244+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_veeam_credential_dumping_script.yml": {
+    "rules_generated": [
+      108918
+    ],
+    "last_processed": "2026-12-20T04:04:43.012246+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_web_request_cmd_and_cmdlets.yml": {
+    "rules_generated": [
+      101504
+    ],
+    "last_processed": "2026-12-20T04:04:43.012249+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/powershell/powershell_script/posh_ps_win_api_susp_access.yml": {
+    "rules_generated": [
+      101509
+    ],
+    "last_processed": "2026-12-20T04:04:43.012252+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_access/proc_access_win_hktl_sysmonente.yml": {
+    "rules_generated": [
+      101521
+    ],
+    "last_processed": "2026-12-20T04:04:43.012255+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_access/proc_access_win_lsass_python_based_tool.yml": {
+    "rules_generated": [
+      108924
+    ],
+    "last_processed": "2026-12-20T04:04:43.012258+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_access/proc_access_win_uac_bypass_wow64_logger.yml": {
+    "rules_generated": [
+      107512
+    ],
+    "last_processed": "2026-12-20T04:04:43.012260+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_attrib_hiding_files.yml": {
+    "rules_generated": [
+      101540
+    ],
+    "last_processed": "2026-12-20T04:04:43.012263+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_certutil_decode.yml": {
+    "rules_generated": [
+      101557
+    ],
+    "last_processed": "2026-12-20T04:04:43.012266+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_certutil_download_file_sharing_domains.yml": {
+    "rules_generated": [
+      110274
+    ],
+    "last_processed": "2026-12-20T04:04:43.012269+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_certutil_encode.yml": {
+    "rules_generated": [
+      101558
+    ],
+    "last_processed": "2026-12-20T04:04:43.012272+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_certutil_export_pfx.yml": {
+    "rules_generated": [
+      101561
+    ],
+    "last_processed": "2026-12-20T04:04:43.012275+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_cmd_dosfuscation.yml": {
+    "rules_generated": [
+      101565
+    ],
+    "last_processed": "2026-12-20T04:04:43.012277+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_curl_download_susp_file_sharing_domains.yml": {
+    "rules_generated": [
+      101589
+    ],
+    "last_processed": "2026-12-20T04:04:43.012280+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_diskshadow_script_mode_susp_ext.yml": {
+    "rules_generated": [
+      101600
+    ],
+    "last_processed": "2026-12-20T04:04:43.012283+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_explorer_break_process_tree.yml": {
+    "rules_generated": [
+      101612
+    ],
+    "last_processed": "2026-12-20T04:04:43.012285+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_findstr_recon_pipe_output.yml": {
+    "rules_generated": [
+      111179
+    ],
+    "last_processed": "2026-12-20T04:04:43.012288+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_findstr_security_keyword_lookup.yml": {
+    "rules_generated": [
+      111180
+    ],
+    "last_processed": "2026-12-20T04:04:43.012291+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_ftp_arbitrary_command_execution.yml": {
+    "rules_generated": [
+      101623
+    ],
+    "last_processed": "2026-12-20T04:04:43.012294+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_cobaltstrike_load_by_rundll32.yml": {
+    "rules_generated": [
+      101636
+    ],
+    "last_processed": "2026-12-20T04:04:43.012297+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_covenant.yml": {
+    "rules_generated": [
+      101642
+    ],
+    "last_processed": "2026-12-20T04:04:43.012300+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_crackmapexec_powershell_obfuscation.yml": {
+    "rules_generated": [
+      101650
+    ],
+    "last_processed": "2026-12-20T04:04:43.012303+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_defendnot_execution.yml": {
+    "rules_generated": [
+      101651,
+      101652,
+      101653
+    ],
+    "last_processed": "2026-12-20T04:04:43.012310+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_dumpert.yml": {
+    "rules_generated": [
+      108956,
+      108957
+    ],
+    "last_processed": "2026-12-20T04:04:43.012314+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_goldendmsa.yml": {
+    "rules_generated": [
+      105630,
+      105631
+    ],
+    "last_processed": "2026-12-20T04:04:43.012319+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_hydra.yml": {
+    "rules_generated": [
+      108965
+    ],
+    "last_processed": "2026-12-20T04:04:43.012321+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_inveigh.yml": {
+    "rules_generated": [
+      108967
+    ],
+    "last_processed": "2026-12-20T04:04:43.012324+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_invoke_obfuscation_clip.yml": {
+    "rules_generated": [
+      101664
+    ],
+    "last_processed": "2026-12-20T04:04:43.012327+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_invoke_obfuscation_via_compress.yml": {
+    "rules_generated": [
+      101665
+    ],
+    "last_processed": "2026-12-20T04:04:43.012329+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_invoke_obfuscation_via_var.yml": {
+    "rules_generated": [
+      101667
+    ],
+    "last_processed": "2026-12-20T04:04:43.012332+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_koadic.yml": {
+    "rules_generated": [
+      101669
+    ],
+    "last_processed": "2026-12-20T04:04:43.012335+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_relay_attacks_tools.yml": {
+    "rules_generated": [
+      113577
+    ],
+    "last_processed": "2026-12-20T04:04:43.012338+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_hktl_sliver_c2_execution_pattern.yml": {
+    "rules_generated": [
+      101685
+    ],
+    "last_processed": "2026-12-20T04:04:43.012341+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_icacls_deny.yml": {
+    "rules_generated": [
+      101693
+    ],
+    "last_processed": "2026-12-20T04:04:43.012344+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_iis_appcmd_susp_module_install.yml": {
+    "rules_generated": [
+      105635
+    ],
+    "last_processed": "2026-12-20T04:04:43.012347+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_lolbin_replace.yml": {
+    "rules_generated": [
+      110301
+    ],
+    "last_processed": "2026-12-20T04:04:43.012349+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_msiexec_dll.yml": {
+    "rules_generated": [
+      101768
+    ],
+    "last_processed": "2026-12-20T04:04:43.012352+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_msiexec_install_quiet.yml": {
+    "rules_generated": [
+      101771
+    ],
+    "last_processed": "2026-12-20T04:04:43.012356+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_msra_process_injection.yml": {
+    "rules_generated": [
+      107584
+    ],
+    "last_processed": "2026-12-20T04:04:43.012358+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_node_new_agent_skills_installed.yml": {
+    "rules_generated": [
+      101789
+    ],
+    "last_processed": "2026-12-20T04:04:43.012361+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_nslookup_poweshell_download.yml": {
+    "rules_generated": [
+      110305
+    ],
+    "last_processed": "2026-12-20T04:04:43.012364+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_office_arbitrary_cli_download.yml": {
+    "rules_generated": [
+      101798
+    ],
+    "last_processed": "2026-12-20T04:04:43.012368+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_adsi_create_user.yml": {
+    "rules_generated": [
+      105640
+    ],
+    "last_processed": "2026-12-20T04:04:43.012371+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_amsi_init_failed_bypass.yml": {
+    "rules_generated": [
+      101819
+    ],
+    "last_processed": "2026-12-20T04:04:43.012374+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_amsi_null_bits_bypass.yml": {
+    "rules_generated": [
+      101820
+    ],
+    "last_processed": "2026-12-20T04:04:43.012377+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_cmdlet_invocation_via_exported_commands_array_index.yml": {
+    "rules_generated": [
+      101838
+    ],
+    "last_processed": "2026-12-20T04:04:43.012380+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_computer_discovery_get_adcomputer.yml": {
+    "rules_generated": [
+      111215
+    ],
+    "last_processed": "2026-12-20T04:04:43.012383+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_decrypt_pattern.yml": {
+    "rules_generated": [
+      101843
+    ],
+    "last_processed": "2026-12-20T04:04:43.012386+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_download_cradle_obfuscated.yml": {
+    "rules_generated": [
+      101852
+    ],
+    "last_processed": "2026-12-20T04:04:43.012389+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_download_iex.yml": {
+    "rules_generated": [
+      101853
+    ],
+    "last_processed": "2026-12-20T04:04:43.012391+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_download_susp_file_sharing_domains.yml": {
+    "rules_generated": [
+      101855
+    ],
+    "last_processed": "2026-12-20T04:04:43.012394+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_iex_patterns.yml": {
+    "rules_generated": [
+      101861
+    ],
+    "last_processed": "2026-12-20T04:04:43.012397+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_invocation_specific.yml": {
+    "rules_generated": [
+      101864
+    ],
+    "last_processed": "2026-12-20T04:04:43.012399+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_kerberos_kerberos_ticket_request_via_cli.yml": {
+    "rules_generated": [
+      109014
+    ],
+    "last_processed": "2026-12-20T04:04:43.012402+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_obfuscation_via_utf8.yml": {
+    "rules_generated": [
+      101871
+    ],
+    "last_processed": "2026-12-20T04:04:43.012405+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_sam_access.yml": {
+    "rules_generated": [
+      109015
+    ],
+    "last_processed": "2026-12-20T04:04:43.012408+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_powershell_user_discovery_get_aduser.yml": {
+    "rules_generated": [
+      111217
+    ],
+    "last_processed": "2026-12-20T04:04:43.012411+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_pua_nmap_zenmap.yml": {
+    "rules_generated": [
+      111241,
+      111242
+    ],
+    "last_processed": "2026-12-20T04:04:43.012415+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_pua_pingcastle_script_parent.yml": {
+    "rules_generated": [
+      101924
+    ],
+    "last_processed": "2026-12-20T04:04:43.012418+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_reg_internal_tools_setting_tampering.yml": {
+    "rules_generated": [
+      105653
+    ],
+    "last_processed": "2026-12-20T04:04:43.012421+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_regedit_export_critical_keys.yml": {
+    "rules_generated": [
+      114567
+    ],
+    "last_processed": "2026-12-20T04:04:43.012424+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_regsvr32_susp_extensions.yml": {
+    "rules_generated": [
+      101967
+    ],
+    "last_processed": "2026-12-20T04:04:43.012427+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_renamed_binary.yml": {
+    "rules_generated": [
+      101976
+    ],
+    "last_processed": "2026-12-20T04:04:43.012429+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_rpcping_credential_capture.yml": {
+    "rules_generated": [
+      109034
+    ],
+    "last_processed": "2026-12-20T04:04:43.012432+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_rundll32_advpack_obfuscated_ordinal_call.yml": {
+    "rules_generated": [
+      101998
+    ],
+    "last_processed": "2026-12-20T04:04:43.012435+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_rundll32_obfuscated_ordinal_call.yml": {
+    "rules_generated": [
+      102002
+    ],
+    "last_processed": "2026-12-20T04:04:43.012437+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_rundll32_registered_com_objects.yml": {
+    "rules_generated": [
+      107601
+    ],
+    "last_processed": "2026-12-20T04:04:43.012440+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_rundll32_unc_path.yml": {
+    "rules_generated": [
+      102017
+    ],
+    "last_processed": "2026-12-20T04:04:43.012443+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_schtasks_guid_task_name.yml": {
+    "rules_generated": [
+      107611
+    ],
+    "last_processed": "2026-12-20T04:04:43.012446+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_sqlcmd_veeam_dump.yml": {
+    "rules_generated": [
+      113592
+    ],
+    "last_processed": "2026-12-20T04:04:43.012449+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_bad_opsec_sacrificial_processes.yml": {
+    "rules_generated": [
+      102038,
+      102039,
+      102040,
+      102041,
+      102042
+    ],
+    "last_processed": "2026-12-20T04:04:43.012459+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_cli_obfuscation_escape_char.yml": {
+    "rules_generated": [
+      102044
+    ],
+    "last_processed": "2026-12-20T04:04:43.012462+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_cross_user_process_spawn.yml": {
+    "rules_generated": [
+      107631
+    ],
+    "last_processed": "2026-12-20T04:04:43.012465+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_crypto_mining_monero.yml": {
+    "rules_generated": [
+      114077
+    ],
+    "last_processed": "2026-12-20T04:04:43.012468+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_etw_trace_evasion.yml": {
+    "rules_generated": [
+      102075
+    ],
+    "last_processed": "2026-12-20T04:04:43.012470+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_eventlog_content_recon.yml": {
+    "rules_generated": [
+      109042
+    ],
+    "last_processed": "2026-12-20T04:04:43.012473+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_ms_appinstaller_download.yml": {
+    "rules_generated": [
+      102088
+    ],
+    "last_processed": "2026-12-20T04:04:43.012476+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_right_to_left_override.yml": {
+    "rules_generated": [
+      102101
+    ],
+    "last_processed": "2026-12-20T04:04:43.012478+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_system_exe_anomaly.yml": {
+    "rules_generated": [
+      102107
+    ],
+    "last_processed": "2026-12-20T04:04:43.012481+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_web_request_cmd_and_cmdlets.yml": {
+    "rules_generated": [
+      102110
+    ],
+    "last_processed": "2026-12-20T04:04:43.012484+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_webserver_child_process.yml": {
+    "rules_generated": [
+      105679
+    ],
+    "last_processed": "2026-12-20T04:04:43.012486+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_webserver_child_process_hacking.yml": {
+    "rules_generated": [
+      113059,
+      113060,
+      113061
+    ],
+    "last_processed": "2026-12-20T04:04:43.012492+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_webserver_child_process_recon.yml": {
+    "rules_generated": [
+      113062,
+      113063,
+      113064
+    ],
+    "last_processed": "2026-12-20T04:04:43.012498+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_susp_webserver_child_process_scripting_enum.yml": {
+    "rules_generated": [
+      113065,
+      113066,
+      113067
+    ],
+    "last_processed": "2026-12-20T04:04:43.012504+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_svchost_execution_with_no_cli_flags.yml": {
+    "rules_generated": [
+      107639
+    ],
+    "last_processed": "2026-12-20T04:04:43.012507+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_sysinternals_procdump.yml": {
+    "rules_generated": [
+      109062
+    ],
+    "last_processed": "2026-12-20T04:04:43.012510+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_sysinternals_psservice.yml": {
+    "rules_generated": [
+      107642
+    ],
+    "last_processed": "2026-12-20T04:04:43.012513+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_sysinternals_pssuspend_execution.yml": {
+    "rules_generated": [
+      107644
+    ],
+    "last_processed": "2026-12-20T04:04:43.012515+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_sysinternals_sysmon_config_update.yml": {
+    "rules_generated": [
+      102126
+    ],
+    "last_processed": "2026-12-20T04:04:43.012518+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_sysinternals_sysmon_uninstall.yml": {
+    "rules_generated": [
+      102127
+    ],
+    "last_processed": "2026-12-20T04:04:43.012521+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_systemsettingsadminflows_defender_disable.yml": {
+    "rules_generated": [
+      102131
+    ],
+    "last_processed": "2026-12-20T04:04:43.012524+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_uac_bypass_cmstp_com_object_access.yml": {
+    "rules_generated": [
+      102138
+    ],
+    "last_processed": "2026-12-20T04:04:43.012526+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_uac_bypass_icmluautil.yml": {
+    "rules_generated": [
+      107654
+    ],
+    "last_processed": "2026-12-20T04:04:43.012529+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_uac_bypass_idiagnostic_profile.yml": {
+    "rules_generated": [
+      102139
+    ],
+    "last_processed": "2026-12-20T04:04:43.012532+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_uac_bypass_ntfs_reparse_point.yml": {
+    "rules_generated": [
+      107658
+    ],
+    "last_processed": "2026-12-20T04:04:43.012534+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_vscode_tunnel_execution.yml": {
+    "rules_generated": [
+      110380
+    ],
+    "last_processed": "2026-12-20T04:04:43.012537+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_vscode_tunnel_renamed_execution.yml": {
+    "rules_generated": [
+      110384
+    ],
+    "last_processed": "2026-12-20T04:04:43.012540+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_webshell_chopper.yml": {
+    "rules_generated": [
+      105683
+    ],
+    "last_processed": "2026-12-20T04:04:43.012543+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_winrs_local_command_execution.yml": {
+    "rules_generated": [
+      112645
+    ],
+    "last_processed": "2026-12-20T04:04:43.012546+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wlrmdr_uncommon_child_process.yml": {
+    "rules_generated": [
+      102165
+    ],
+    "last_processed": "2026-12-20T04:04:43.012548+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wmic_eventconsumer_creation.yml": {
+    "rules_generated": [
+      107673
+    ],
+    "last_processed": "2026-12-20T04:04:43.012551+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wmic_stdregprov_reg_enumeration.yml": {
+    "rules_generated": [
+      102180
+    ],
+    "last_processed": "2026-12-20T04:04:43.012554+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wmic_stdregprov_reg_modification.yml": {
+    "rules_generated": [
+      102181
+    ],
+    "last_processed": "2026-12-20T04:04:43.012557+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wmic_uninstall_security_products.yml": {
+    "rules_generated": [
+      102186
+    ],
+    "last_processed": "2026-12-20T04:04:43.012560+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wmic_xsl_script_processing.yml": {
+    "rules_generated": [
+      102189
+    ],
+    "last_processed": "2026-12-20T04:04:43.012563+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wsl_binary_hijack_execution.yml": {
+    "rules_generated": [
+      102196
+    ],
+    "last_processed": "2026-12-20T04:04:43.012566+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wsl_installlocation_modification_via_cmdline.yml": {
+    "rules_generated": [
+      105686
+    ],
+    "last_processed": "2026-12-20T04:04:43.012568+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wsl_masquerading.yml": {
+    "rules_generated": [
+      102202
+    ],
+    "last_processed": "2026-12-20T04:04:43.012571+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_wuauclt_no_cli_flags_execution.yml": {
+    "rules_generated": [
+      102204
+    ],
+    "last_processed": "2026-12-20T04:04:43.012573+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/process_creation/proc_creation_win_xbootmgrsleep_uncommon_child_process.yml": {
+    "rules_generated": [
+      102207
+    ],
+    "last_processed": "2026-12-20T04:04:43.012576+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_delete/registry_delete_removal_amsi_registry_key.yml": {
+    "rules_generated": [
+      102211
+    ],
+    "last_processed": "2026-12-20T04:04:43.012579+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_delete/registry_delete_runmru.yml": {
+    "rules_generated": [
+      102213
+    ],
+    "last_processed": "2026-12-20T04:04:43.012581+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_event/registry_event_cmstp_execution_by_registry.yml": {
+    "rules_generated": [
+      102216
+    ],
+    "last_processed": "2026-12-20T04:04:43.012584+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_event/registry_event_new_dll_added_to_appcertdlls_registry_key.yml": {
+    "rules_generated": [
+      107679
+    ],
+    "last_processed": "2026-12-20T04:04:43.012587+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_event/registry_event_persistence_recycle_bin.yml": {
+    "rules_generated": [
+      107681,
+      107682
+    ],
+    "last_processed": "2026-12-20T04:04:43.012591+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_event/registry_event_shell_open_keys_manipulation.yml": {
+    "rules_generated": [
+      105702,
+      105703,
+      105704
+    ],
+    "last_processed": "2026-12-20T04:04:43.012597+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_allow_defender_firewall_exceptions.yml": {
+    "rules_generated": [
+      102221
+    ],
+    "last_processed": "2026-12-20T04:04:43.012600+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_amsi_com_hijack.yml": {
+    "rules_generated": [
+      102222
+    ],
+    "last_processed": "2026-12-20T04:04:43.012603+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_classes.yml": {
+    "rules_generated": [
+      107690
+    ],
+    "last_processed": "2026-12-20T04:04:43.012606+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_common.yml": {
+    "rules_generated": [
+      107691
+    ],
+    "last_processed": "2026-12-20T04:04:43.012609+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_asep_reg_keys_modification_wow6432node_classes.yml": {
+    "rules_generated": [
+      107701
+    ],
+    "last_processed": "2026-12-20T04:04:43.012612+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_bypass_uac_using_eventviewer.yml": {
+    "rules_generated": [
+      107704
+    ],
+    "last_processed": "2026-12-20T04:04:43.012615+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_bypass_via_wsreset.yml": {
+    "rules_generated": [
+      107706
+    ],
+    "last_processed": "2026-12-20T04:04:43.012617+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_defender_firewall_add_exception.yml": {
+    "rules_generated": [
+      102229
+    ],
+    "last_processed": "2026-12-20T04:04:43.012620+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_disable_function_user.yml": {
+    "rules_generated": [
+      105720,
+      105721,
+      105722
+    ],
+    "last_processed": "2026-12-20T04:04:43.012626+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_disabled_exploit_guard_net_protection_on_ms_defender.yml": {
+    "rules_generated": [
+      102241
+    ],
+    "last_processed": "2026-12-20T04:04:43.012629+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_hhctrl_persistence.yml": {
+    "rules_generated": [
+      105736
+    ],
+    "last_processed": "2026-12-20T04:04:43.012632+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_persistence_comhijack_psfactorybuffer.yml": {
+    "rules_generated": [
+      107723
+    ],
+    "last_processed": "2026-12-20T04:04:43.012634+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_persistence_ifilter.yml": {
+    "rules_generated": [
+      105754
+    ],
+    "last_processed": "2026-12-20T04:04:43.012637+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_persistence_mycomputer.yml": {
+    "rules_generated": [
+      105758
+    ],
+    "last_processed": "2026-12-20T04:04:43.012641+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_security_center_av_registry_modification.yml": {
+    "rules_generated": [
+      102273
+    ],
+    "last_processed": "2026-12-20T04:04:43.012644+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_terminal_server_tampering.yml": {
+    "rules_generated": [
+      105776,
+      105777,
+      105778,
+      105779
+    ],
+    "last_processed": "2026-12-20T04:04:43.012651+00:00"
+  },
+  "/home/runner/work/EVTX-Wazuh-rules/EVTX-Wazuh-rules/data/sigma_rules/SigmaHQ/rules/windows/registry/registry_set/registry_set_wsl_installlocation_registry_key_modification.yml": {
+    "rules_generated": [
+      105784
+    ],
+    "last_processed": "2026-12-20T04:04:43.012654+00:00"
   }
 }

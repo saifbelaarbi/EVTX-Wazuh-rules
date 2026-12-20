@@ -247,4 +247,37 @@
     <description>Sigma: Enable Local Manifest Installation With Winget</description>
     <group>persistence,sigma_converted,</group>
   </rule>
+  <rule id="105418" level="10">
+    <if_sid>60003</if_sid>
+    <field name="win.eventdata.provider_Name">MSSQL</field>
+    <field name="win.system.eventID">33205</field>
+    <field name="win.eventdata.data">object_name:sysadmin|statement:alter server role [sysadmin] add member </field>
+    <description>Sigma: MSSQL Add Account To Sysadmin Role</description>
+    <group>persistence,sigma_converted,</group>
+  </rule>
+  <rule id="105540" level="9">
+    <if_sid>61613</if_sid>
+    <field name="win.eventdata.image">\\powershell.exe$|\\powershell_ise.exe$|\\pwsh.exe$</field>
+    <field name="win.eventdata.targetFilename">.bat$|.chm$|.cmd$|.com$|.dll$|.exe$|.hta$|.jar$|.js$|.jse$|.ocx$|.scr$|.sys$|.vbe$|.vbs$|.wsf$</field>
+    <description>Sigma: Potential Binary Or Script Dropper Via PowerShell</description>
+    <group>persistence,sigma_converted,</group>
+  </rule>
+  <rule id="105736" level="10">
+    <if_sid>61615</if_sid>
+    <field name="win.eventdata.targetObject">\\CLSID\\{52A2AAAE-085D-4187-97EA-8C30DB990436}\\InprocServer32\\\(Default\)</field>
+    <description>Sigma: Persistence Via Hhctrl.ocx</description>
+    <group>persistence,sigma_converted,</group>
+  </rule>
+  <rule id="105754" level="9">
+    <if_sid>61615</if_sid>
+    <field name="win.eventdata.targetObject">\\SOFTWARE\\Classes\\CLSID|\\PersistentAddinsRegistered\\{89BCB740-6119-101A-BCB7-00DD010655AF}</field>
+    <description>Sigma: Register New IFiltre For Persistence</description>
+    <group>persistence,sigma_converted,</group>
+  </rule>
+  <rule id="105758" level="10">
+    <if_sid>61615</if_sid>
+    <field name="win.eventdata.targetObject">path\\\(Default\)$</field>
+    <description>Sigma: Potential Persistence Via MyComputer Registry Keys</description>
+    <group>persistence,sigma_converted,</group>
+  </rule>
 </group>

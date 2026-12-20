@@ -72,4 +72,13 @@
     </mitre>
     <group>execution,sigma_converted,</group>
   </rule>
+  <rule id="102213" level="9">
+    <if_sid>61614</if_sid>
+    <field name="win.eventdata.targetObject">\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\RunMRU\\</field>
+    <description>Sigma: RunMRU Registry Key Deletion - Registry</description>
+    <mitre>
+      <id>T1070.003</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
 </group>

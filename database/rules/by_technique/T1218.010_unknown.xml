@@ -88,6 +88,16 @@
     </mitre>
     <group>execution,sigma_converted,</group>
   </rule>
+  <rule id="101967" level="9">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.commandLine">.bin$|.bin $|.bin"$|.bin" $|.bmp$|.bmp $|.bmp"$|.bmp" $|.cr2$|.cr2 $|.cr2"$|.cr2" $|.dat$|.dat $|.dat"$|.dat" $|.eps$|.eps $|.eps"$|.eps" $|.gif$|.gif $|.gif"$|.gif" $|.ico$|.ico $|.ico"$|.ico" $|.jpeg$|.jpeg $|.jpeg"$|.jpeg" $|.jpg$|.jpg $|.jpg"$|.jpg" $|.log$|.log $|.log"$|.log" $|.nef$|.nef $|.nef"$|.nef" $|.orf$|.orf $|.orf"$|.orf" $|.png$|.png $|.png"$|.png" $|.raw$|.raw $|.raw"$|.raw" $|.rtf$|.rtf $|.rtf"$|.rtf" $|.sr2$|.sr2 $|.sr2"$|.sr2" $|.temp$|.temp $|.temp"$|.temp" $|.tif$|.tif $|.tif"$|.tif" $|.tiff$|.tiff $|.tiff"$|.tiff" $|.tmp$|.tmp $|.tmp"$|.tmp" $|.txt$|.txt $|.txt"$|.txt" $</field>
+    <field name="win.eventdata.image">\\regsvr32.exe$</field>
+    <description>Sigma: Regsvr32 DLL Execution With Suspicious File Extension</description>
+    <mitre>
+      <id>T1218.010</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
   <rule id="112006" level="10">
     <if_sid>61603</if_sid>
     <field name="win.eventdata.commandLine">regsvr32</field>

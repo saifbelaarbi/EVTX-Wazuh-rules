@@ -258,6 +258,66 @@
     </mitre>
     <group>execution,sigma_converted,</group>
   </rule>
+  <rule id="101636" level="13">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.commandLine"> StartW$| StartW"$|,StartW$|,StartW"$</field>
+    <field name="win.eventdata.image">\\rundll32.exe$</field>
+    <description>Sigma: CobaltStrike Load by Rundll32</description>
+    <mitre>
+      <id>T1218.011</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
+  <rule id="102038" level="9">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">\\regasm.exe$</field>
+    <field name="win.eventdata.commandLine">regasm.exe$|regasm.exe $|regasm.exe"$|regasm.exe" $</field>
+    <description>Sigma: Bad Opsec Defaults Sacrificial Processes With Improper Arguments</description>
+    <mitre>
+      <id>T1218.011</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
+  <rule id="102039" level="9">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">\\regsvcs.exe$</field>
+    <field name="win.eventdata.commandLine">regsvcs.exe$|regsvcs.exe $|regsvcs.exe"$|regsvcs.exe" $</field>
+    <description>Sigma: Bad Opsec Defaults Sacrificial Processes With Improper Arguments</description>
+    <mitre>
+      <id>T1218.011</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
+  <rule id="102040" level="9">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">\\regsvr32.exe$</field>
+    <field name="win.eventdata.commandLine">regsvr32.exe$|regsvr32.exe $|regsvr32.exe"$|regsvr32.exe" $</field>
+    <description>Sigma: Bad Opsec Defaults Sacrificial Processes With Improper Arguments</description>
+    <mitre>
+      <id>T1218.011</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
+  <rule id="102041" level="9">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">\\rundll32.exe$</field>
+    <field name="win.eventdata.commandLine">rundll32.exe$|rundll32.exe $|rundll32.exe"$|rundll32.exe" $</field>
+    <description>Sigma: Bad Opsec Defaults Sacrificial Processes With Improper Arguments</description>
+    <mitre>
+      <id>T1218.011</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
+  <rule id="102042" level="9">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.image">\\WerFault.exe$</field>
+    <field name="win.eventdata.commandLine">WerFault.exe$|WerFault.exe $|WerFault.exe"$|WerFault.exe" $</field>
+    <description>Sigma: Bad Opsec Defaults Sacrificial Processes With Improper Arguments</description>
+    <mitre>
+      <id>T1218.011</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
   <rule id="108642" level="12">
     <if_sid>61603</if_sid>
     <field name="win.eventdata.commandLine">\\TrolleyExpress 7|\\TrolleyExpress 8|\\TrolleyExpress 9|\\TrolleyExpress.exe 7|\\TrolleyExpress.exe 8|\\TrolleyExpress.exe 9|\\TrolleyExpress.exe -ma </field>

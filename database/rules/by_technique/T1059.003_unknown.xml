@@ -127,4 +127,16 @@
     </mitre>
     <group>execution,sigma_converted,</group>
   </rule>
+  <rule id="101669" level="9">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.commandLine"> /q /c |chcp | &amp; | 1&gt; </field>
+    <field name="win.eventdata.image">\\cmd.exe$</field>
+    <description>Sigma: HackTool - Koadic Execution</description>
+    <mitre>
+      <id>T1059.003</id>
+      <id>T1059.005</id>
+      <id>T1059.007</id>
+    </mitre>
+    <group>execution,sigma_converted,</group>
+  </rule>
 </group>

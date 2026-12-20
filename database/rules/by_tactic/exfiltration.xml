@@ -334,4 +334,23 @@
     </mitre>
     <group>exfiltration,sigma_converted,</group>
   </rule>
+  <rule id="114554" level="12">
+    <if_sid>91801</if_sid>
+    <field name="win.eventdata.scriptBlockText">Get-content |foreach|[System.Net.Dns]::GetHostEntry|Out-File</field>
+    <description>Sigma: PowerShell Script With File Hostname Resolving Capabilities</description>
+    <mitre>
+      <id>T1020</id>
+    </mitre>
+    <group>exfiltration,sigma_converted,</group>
+  </rule>
+  <rule id="114567" level="13">
+    <if_sid>61603</if_sid>
+    <field name="win.eventdata.commandLine">\\sam$|\\sam $|\\sam"$|\\sam" $|\\security$|\\security $|\\security"$|\\security" $|\\system$|\\system $|\\system"$|\\system" $</field>
+    <field name="win.eventdata.image">\\regedit.exe$</field>
+    <description>Sigma: Exports Critical Registry Keys To a File</description>
+    <mitre>
+      <id>T1012</id>
+    </mitre>
+    <group>exfiltration,sigma_converted,</group>
+  </rule>
 </group>
